@@ -17,3 +17,8 @@
 - Поиск по товарам, тегам и описанию.
 - RU/EN локализация.
 - Reanimated + Gesture Handler, swipeable карточки.
+
+![alt text](1.png)
+![alt text](2.png)
+![alt text](3.png)
+![alt text](4.png)
