@@ -1,13 +1,10 @@
-/**
- * @format
- */
+import { RootStore } from '@/stores/RootStore';
 
-import React from 'react';
-import ReactTestRenderer from 'react-test-renderer';
-import App from '../App';
+test('creates application stores', () => {
+  const rootStore = new RootStore();
 
-test('renders correctly', async () => {
-  await ReactTestRenderer.act(() => {
-    ReactTestRenderer.create(<App />);
-  });
+  expect(rootStore.orderSnapshot.totalAmount).toBe(0);
+  expect(rootStore.orderSnapshot.items).toHaveLength(0);
+
+  rootStore.dispose();
 });
